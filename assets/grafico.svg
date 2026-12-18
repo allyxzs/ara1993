@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="266" viewBox="0 0 720 266">
+<rect width="720" height="266" fill="#0a0e16"/>
+<text x="24" y="34" font-family="sans-serif" font-size="20" font-weight="bold" fill="#eaf0fa">Fries: oven vs air fryer</text>
+<text x="24" y="78" font-family="sans-serif" font-size="15" fill="#9fb0c7">oven temp C</text>
+<rect x="190" y="56" width="440" height="34" rx="8" fill="#f472b6"/>
+<text x="640" y="78" font-family="sans-serif" font-size="15" font-weight="bold" fill="#eaf0fa">220</text>
+<text x="24" y="126" font-family="sans-serif" font-size="15" fill="#9fb0c7">air temp C</text>
+<rect x="190" y="104" width="400" height="34" rx="8" fill="#f472b6"/>
+<text x="600" y="126" font-family="sans-serif" font-size="15" font-weight="bold" fill="#eaf0fa">200</text>
+<text x="24" y="174" font-family="sans-serif" font-size="15" fill="#9fb0c7">oven min x5</text>
+<rect x="190" y="152" width="250" height="34" rx="8" fill="#f472b6"/>
+<text x="450" y="174" font-family="sans-serif" font-size="15" font-weight="bold" fill="#eaf0fa">125</text>
+<text x="24" y="222" font-family="sans-serif" font-size="15" fill="#9fb0c7">air min x5</text>
+<rect x="190" y="200" width="200" height="34" rx="8" fill="#f472b6"/>
+<text x="400" y="222" font-family="sans-serif" font-size="15" font-weight="bold" fill="#eaf0fa">100</text>
+</svg>
