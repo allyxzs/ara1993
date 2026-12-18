@@ -1,0 +1,8 @@
+{
+  "food": "fries",
+  "oven_c": 220,
+  "oven_minutes": 25,
+  "thickness_cm": 1,
+  "frozen": false,
+  "crowded": false
+}
